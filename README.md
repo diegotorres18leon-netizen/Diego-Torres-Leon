@@ -1,4 +1,4 @@
-# Diego-Torres-Leon
+# Codigo Proyecto final Programación aplicada
 Link para la descargar de un codigo en Arduino IDE
 //GRUPO 6 - EXAMEN FINAL
 //-Ferrer Mucha Brigitte Leidy
